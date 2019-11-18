@@ -8,5 +8,7 @@ If you are able to remember 13 sequences then you Win!
 This project includes a schematic, the software and some instructions.
 We used the Free Open Source Software (FOSS) Kicad to create the schematic.  https://kicad-pcb.org
 We used the Arduino IDE to create the software and program the ATTiny84A.    https://arduino.cc
+We used an Arduino UNO to program the ATTiny84A microcontroller.
+
 
  
